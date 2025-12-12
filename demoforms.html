@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HTML Forms</title>
+    </head>
+    <body style="background-color:rgb(219, 152, 244);">
+        <form>
+        <table width="50%" border="1">
+            <tr>
+                <td colspan="2" align="center">INFORMATION</td>
+            </tr>
+            <tr>
+                <td>Name:</td>
+                <td><input type="text" name="fullname" required></td>
+            </tr>
+            <tr>
+                <td>Birthday</td>
+                <td><input type="date" name="birthday"></td>
+            </tr>
+            <tr>
+                <td>Password</td>
+                <td><input type="password" name="password"></td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" id="Male" name="gender" value="Male"> Lalaki
+                    <input type="radio" id="Female" name="gender" value="Female"> Babae
+
+                </td>
+            </tr>
+            <tr>
+                <td>Course</td>
+                <td>
+                <select name="course"> 
+                    <option value="BSCS">BS ComSci</option> 
+                    <option value="BSIT">BS InfoTech</option> 
+                    <option value="BSA">BS Acctng</option> 
+                    <option value="BSN">BS Nursing</option> 
+                </select></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td>Favorite Fruits? </td>
+                <td>
+                    <input type="checkbox" name="apple" value="Apple"> Apple <br>
+                    <input type="checkbox" name="banana" value="Banana"> Banana <br>
+                    <input type="checkbox" name="orange" value="Orange"> Orange <br>
+                    <input type="checkbox" name="grapes" value="Grapes"> Grapes <br>
+                    <input type="checkbox" name="pineapple" value="Pineapple"> Pineapple
+
+                </td>
+            </tr>
+            <tr>
+                <td>Upload your picture</td>
+                <td><input type="file"></td>
+            </tr>
+            <tr>
+                <td>Comments and Suggestions</td>
+                <td><textarea name="comment" rows="10" cols="70"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Submit">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+
+
+        
+    </body>
+
+
+</html>
